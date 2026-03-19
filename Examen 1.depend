@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1773947839 source:c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\main.cpp
+	<iostream>
+	<thread>
+	<chrono>
+	"ColaMedieval.hpp"
+	"Cola.hpp"
+	"Persona.hpp"
+	"Aleatorio.hpp"
+
+1773947938 source:c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\colamedieval.cpp
+	<iostream>
+	"ColaMedieval.hpp"
+
+1773941593 c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\colamedieval.hpp
+	<exception>
+	"Persona.hpp"
+
+1773945191 c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\persona.hpp
+	<string>
+
+1773947860 source:c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\persona.cpp
+	<iostream>
+	"Persona.hpp"
+	"Aleatorio.hpp"
+
+1773942018 source:c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\aleatorio.cpp
+	<windows.h>
+
+1773942018 c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\aleatorio.hpp
+
+1773942920 c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\cola.hpp
+	<iostream>
+	<string>
+	"Cola.hpp"
+	<exception>
+	"Cola.tpp"
+
+1773942920 c:\users\axel\desktop\4to semestre\estructura de datos\examenes\examen 1\cola.tpp
+	<iostream>
+
